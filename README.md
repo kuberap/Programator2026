@@ -18,10 +18,10 @@ Chcete-li projekt stáhnout a spustit na svém počítači, postupujte následov
 
 1. **Naklonujte repozitář z GitHubu:**
    ```bash 
-   git clone https://github.com/kuberap/Programator2025.git 
+   git clone https://github.com/kuberap/Programator2026.git 
 2. **Vstupte do naklonované složky:**
     ```bash 
-    cd Programator2025 
+    cd Programator2026 
 3. **Vytvořte virtuální prostředí:**
     ```bash
     python -m venv venv
